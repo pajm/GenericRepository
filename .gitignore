@@ -20,6 +20,4 @@ obj/
 packages/
 # Misc
 *.log
-# Ignore all .md files
-*.md
 # But maybe need README? Not needed.
