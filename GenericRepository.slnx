@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GenericRepository.App/GenericRepository.App.csproj" />
+  <Project Path="GenericRepository.Core/GenericRepository.Core.csproj" />
+</Solution>

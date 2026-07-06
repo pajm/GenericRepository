@@ -1,0 +1,25 @@
+# .NET default ignores
+# VS and .NET
+bin/
+obj/
+# Visual Studio Code
+.vscode/
+# Rider
+.idea/
+# Script generated build files
+*.csproj.user
+*.suo
+*.user
+# Build results
+*.dll
+*.exe
+*.pdb
+*.cache
+*.json
+# NuGet packages
+packages/
+# Misc
+*.log
+# Ignore all .md files
+*.md
+# But maybe need README? Not needed.
